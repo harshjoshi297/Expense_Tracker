@@ -1,0 +1,204 @@
+/* ------------------------------------------------------------------ */
+/* Landing page — hero section                                         */
+/* ------------------------------------------------------------------ */
+
+.hero {
+    padding: 5rem 2rem 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--accent-light);
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0.45rem 1rem;
+    border-radius: 999px;
+    margin-bottom: 2rem;
+}
+
+.hero-badge::before {
+    content: "";
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background: var(--accent);
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    margin-bottom: 1.5rem;
+    max-width: 900px;
+}
+
+.hero-title em {
+    font-style: normal;
+    color: var(--accent);
+    display: block;
+    margin-top: 0.25rem;
+}
+
+.hero-subtitle {
+    font-size: 1.05rem;
+    color: var(--ink-muted);
+    line-height: 1.7;
+    max-width: 580px;
+    margin-bottom: 2.25rem;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 4rem;
+}
+
+.hero-actions .btn-ghost {
+    background: var(--ink);
+    color: var(--paper);
+    border-color: var(--ink);
+}
+
+.hero-actions .btn-ghost:hover {
+    background: var(--ink-soft);
+    border-color: var(--ink-soft);
+    color: var(--paper);
+}
+
+/* ------------------------------------------------------------------ */
+/* Mock dashboard                                                      */
+/* ------------------------------------------------------------------ */
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.mock-card {
+    background: var(--paper-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    width: 100%;
+    max-width: 900px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.06);
+}
+
+.mock-dots {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 1.25rem;
+}
+
+.mock-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.mock-dot-1 { background: #e89a9a; }
+.mock-dot-2 { background: #f1c454; }
+.mock-dot-3 { background: var(--accent); opacity: 0.7; }
+
+.mock-tiles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.mock-tile {
+    background: var(--paper);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    padding: 1.25rem 1.5rem;
+    text-align: left;
+}
+
+.mock-tile-label {
+    font-size: 0.8rem;
+    color: var(--ink-muted);
+    margin-bottom: 0.6rem;
+}
+
+.mock-tile-amount {
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    color: var(--ink);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.mock-tile-meta {
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.mock-tile-meta.up { color: var(--danger); }
+.mock-tile-meta.ok { color: var(--accent); }
+.mock-tile-meta.neutral { color: var(--ink-muted); font-weight: 400; }
+
+.mock-bars-card {
+    background: var(--paper);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    padding: 1.5rem 1.75rem;
+}
+
+.mock-bar-row {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    align-items: center;
+    gap: 1rem;
+}
+
+.mock-bar-row + .mock-bar-row { margin-top: 1rem; }
+
+.mock-cat {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--ink-soft);
+}
+
+.mock-bar-track {
+    height: 8px;
+    background: var(--border-soft);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.mock-bar {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.6s ease;
+}
+
+.mock-bar-food { background: var(--accent-2); }
+.mock-bar-travel { background: #5b7fa6; }
+.mock-bar-bills { background: #8b5e83; }
+
+/* ------------------------------------------------------------------ */
+/* Responsive                                                          */
+/* ------------------------------------------------------------------ */
+
+@media (max-width: 900px) {
+    .hero { padding: 3rem 1.5rem 3rem; }
+    .hero-actions { flex-direction: column; margin-bottom: 3rem; }
+    .hero-actions a { width: 100%; max-width: 280px; text-align: center; }
+    .mock-tiles { grid-template-columns: 1fr; }
+}
